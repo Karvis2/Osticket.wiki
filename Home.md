@@ -43,5 +43,5 @@ Network: NatSwitch
 Hard Disk: D:\Hyper-V\HelpdeskMV.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed at a later time
 ```
-
-
+## ## Asetusten korjaaminen
+![image](https://github.com/user-attachments/assets/ecd2f51c-2a87-4674-a448-32c7fe6e74b8)
