@@ -10,4 +10,10 @@ Palvelupyyntöjen hallintajärjestelmä asennetaan **Debian 12**-virtuaalikonees
 RAM | 4 GB
 CPU | ydin | 3 kpl
 Levytila | 20 GB
-Verkkoliitäntä | NAT
+Verkkoliitäntä | NatSwitch
+Secure Boot | Microsoft UEFI Certificate Authority
+Kiintolevy | Helpdesk.vhdx
+DVD-asema | `M:\lnx\Debian\debian-12.7.0.-amd64-netinst.iso`
+
+![image](https://github.com/user-attachments/assets/a09587bc-57ad-4889-82b3-619e8018a8e3)
+
