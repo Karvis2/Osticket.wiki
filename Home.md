@@ -45,3 +45,6 @@ Operating System: Will be installed at a later time
 ```
 ## ## Asetusten korjaaminen
 ![image](https://github.com/user-attachments/assets/ecd2f51c-2a87-4674-a448-32c7fe6e74b8)
+
+![image](https://github.com/user-attachments/assets/e4c694bd-779c-40b4-9253-924f4c757a68)
+
