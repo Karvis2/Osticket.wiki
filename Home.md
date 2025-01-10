@@ -33,4 +33,8 @@ Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin v
 > ⚠️  Oletuksena kiintolevyn koko on 127 GB, levyn koko OSTicketille voi olla esim. 20 GB.
 
 ![image](https://github.com/user-attachments/assets/e98d103e-cc37-4c10-a427-0686e1a94b86)
+Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuva asennus (1). Asennuksen voi tehdä myös oikealta DVD-asemalta tai ISO-tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4).
+
+![image](https://github.com/user-attachments/assets/187f5d92-29ea-472c-956a-645c873d2ecd)
+
 
